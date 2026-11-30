@@ -34,7 +34,7 @@ _Arkmind Sdn. Bhd._ \
 - Lead contributor to the in-house ticketing and delivery platform that replaced Jira and Redmine: test-case workbooks, nightly regression runs that file their own tickets, code-to-docs drift tracking and an MCP connector for AI agents.
 - Rebuilt the company's core lending platform from scratch as a Turborepo monorepo: no-code journey builder, maker-checker roles, encrypted provider connections (eKYC, e-signing, payments, email) and automated Islamic (Tawarruq) trading, covered by 370+ nightly Playwright cases.
 - Built a vehicle repossession marketplace from scaffold to pilot-ready MVP in one week as sole engineer: compliance-checked bank orders, an offline-first Expo agent app with hashed photo and GPS evidence, QR yard check-in, and a double-entry ledger with dual-approved weekly payouts.
-- Led a pawnshop system's migration from three legacy repos into a typed monorepo with a React Native customer app, then moved production onto AWS behind Cloudflare.
+- Top contributor (1,500+ commits) to the rebuild and production cutover of a multi-shop pawnshop platform: JavaScript to TypeScript behind a 100% coverage gate, a rewritten POS and back office (Vite, TanStack, Ant Design 5), a React Native customer app, security fixes, and a move onto AWS behind Cloudflare.
 - Shipped 1,000+ pull requests across hire-purchase and loan origination platforms, including a Redis/BullMQ round-robin case-assignment engine, and led security hardening across lending products.
 - Led the company-wide regression testing setup: nightly Playwright runs on isolated per-project copies, with failures routed back to the owning developer as tickets.
 - Mentored and guided two junior developers through code reviews, pairing and day-to-day delivery.

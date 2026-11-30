@@ -45,6 +45,20 @@ const projects = [
     github: null
   },
   {
+    id: 'pawnshop-platform',
+    title: 'Pawnshop Platform',
+    category: 'RETAIL_FINTECH',
+    status: 'Live',
+    description: 'Multi-shop pawnshop platform: counter POS, back office, customer mobile app and a shop-side print controller. Led its rebuild from three legacy repos into a typed monorepo and the cutover to production, including security fixes and a move onto AWS behind Cloudflare.',
+    tech: ['React', 'TypeScript', 'React Native', 'TanStack', 'Ant Design', 'Node.js', 'MongoDB', 'Zod', 'AWS'],
+    metrics: {
+      commits: '1,500+ commits (top contributor)',
+      type: 'POS + Back Office + Mobile'
+    },
+    link: null,
+    github: null
+  },
+  {
     id: 'hire-purchase-lms',
     title: 'Hire Purchase LMS',
     category: 'FINTECH_SYSTEM',

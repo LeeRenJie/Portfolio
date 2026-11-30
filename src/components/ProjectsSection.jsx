@@ -31,6 +31,20 @@ const projects = [
     github: null
   },
   {
+    id: 'repossession-marketplace',
+    title: 'Repossession Marketplace',
+    category: 'MARKETPLACE',
+    status: 'Pilot',
+    description: 'Marketplace connecting banks, licensed repossession agents and storage yards. Orders are checked against hire-purchase law, agents claim jobs and capture hashed photo and GPS evidence offline, yards check vehicles in by QR, and a double-entry ledger runs weekly payouts. Built solo in one week.',
+    tech: ['Expo', 'React', 'Astro', 'Express', 'BullMQ', 'Prisma', 'MySQL', 'AWS'],
+    metrics: {
+      build: 'Scaffold to MVP in 1 week',
+      type: 'Three-Sided Marketplace'
+    },
+    link: null,
+    github: null
+  },
+  {
     id: 'hire-purchase-lms',
     title: 'Hire Purchase LMS',
     category: 'FINTECH_SYSTEM',

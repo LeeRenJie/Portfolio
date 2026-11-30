@@ -24,7 +24,9 @@ const skillCategories = [
       { name: "Express.js", level: 78, projects: ["Codeo Backend", "Sheet Linker"] },
       { name: ".NET", level: 60, projects: ["ArkCash White-Label"] },
       { name: "Ruby On Rails", level: 55, projects: ["Internal Tools"] },
-      { name: "Prisma ORM", level: 85, projects: ["ArkHP", "SaaS Lending"] },
+      { name: "Prisma ORM", level: 85, projects: ["ArkHP", "ArkWiki", "ArkCash v2"] },
+      { name: "Hono", level: 75, projects: ["ArkWiki"] },
+      { name: "Redis + BullMQ", level: 70, projects: ["Loan Origination Case Assignment"] },
       { name: "Apollo GraphQL", level: 40, projects: ["Codeo Mobile App"] },
       { name: "Hasura", level: 40, projects: ["Codeo Mobile App"] }
     ]
@@ -54,7 +56,8 @@ const skillCategories = [
     category: "AI & Automation",
     skills: [
       { name: "Prompt Engineering", level: 95, projects: ["AI-Powered Workflows"] },
-      { name: "Claude Code", level: 95, projects: ["Arkmind Landing Page", "Portfolio", "Rapid Development"] },
+      { name: "Claude Code", level: 95, projects: ["Arkmind Skills Library", "Spec-Driven Ticket-to-PR", "Portfolio"] },
+      { name: "MCP Servers", level: 88, projects: ["ArkWiki", "ArkTicket"] },
       { name: "Lovable", level: 80, projects: ["Rapid Prototyping"] },
       { name: "V0", level: 75, projects: ["UI Generation"] },
       { name: "n8n", level: 70, projects: ["Workflow Automation"] },
@@ -73,6 +76,7 @@ const skillCategories = [
       { name: "Turborepo", level: 75, projects: ["Arkmind Monorepo"] },
       { name: "Termius", level: 90, projects: ["SSH Management"] },
       { name: "Jest", level: 70, projects: ["Codeo App Testing, Arkmind Related Projects"] },
+      { name: "Playwright", level: 85, projects: ["ArkCash v2 Nightly Regression", "ArkTicket Regression Runs"] },
       { name: "SonarQube", level: 75, projects: ["Code Quality Scanning, Arkmind Related Projects"] }
     ]
   }

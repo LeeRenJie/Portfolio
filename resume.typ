@@ -26,16 +26,20 @@ Software Engineer with 2 years of experience building fintech platforms in React
 
 #link("https://linkedin.com/in/leerenjie/details/experience/")[== Experience]
 
-=== Software Engineer \
+=== Software Engineer, L2 \
 _Arkmind Sdn. Bhd._ \
 #term[Mar 2026 -- Present][Puchong, MY]
 
-- Part of the team to build a salary deduction personal finance loan platform, enabling government employees to apply for loans with automated salary deduction repayment.
-- Developed DCRIS, a credit reporting platform for licensed moneylenders under AoDL, flagging duplicate borrower applications across lenders to reduce lending risk for AoDL members.
-- - Led product direction and development for CredMatch alongside the CEO, building a lead generation marketplace that routes rejected borrower profiles from aggregator partners to licensed moneylenders on a per-lead revenue model. Drove partnership discussions with a major industry partner and iterated on platform strategy based on feedback.
-- Revamped the Arkmind corporate landing page using Astro and Tailwind CSS, improving site performance and SEO.
-- Restructured the personal loan product codebase into a Turborepo monorepo, streamlining development across shared packages and applications.
-- Tech stack: Next.js, React, TypeScript, Node.js, Prisma, MySQL, Tailwind CSS, Astro, Turborepo
+- Architected and shipped ArkWiki end-to-end as sole engineer: a documentation platform for regulated lending (React/Vite, Hono, Prisma/MySQL, a 50+ tool RBAC-scoped MCP server, a Microsoft Teams bot) with a self-hosted LLM for cited answers, deployed on Kubernetes. It replaced the legacy wiki company-wide.
+- Lead contributor to ArkTicket, the in-house delivery platform that replaced Jira and Redmine: test-case workbooks, nightly regression runs that file their own tickets, code-to-docs drift tracking and an MCP connector for AI agents.
+- Rebuilt the ArkCash lending platform from scratch as a Turborepo monorepo: no-code journey builder, maker-checker roles, encrypted provider connections (eKYC, e-signing, payments, email) and automated Islamic (Tawarruq) trading, covered by 370+ nightly Playwright cases.
+- Led a pawnshop system's migration from three legacy repos into a typed monorepo with a React Native customer app, then moved production onto AWS behind Cloudflare.
+- Shipped 1,000+ pull requests across hire-purchase and loan origination platforms, including a Redis/BullMQ round-robin case-assignment engine, and led security hardening across lending products.
+- Led the company-wide regression testing setup: nightly Playwright runs on isolated per-project copies, with failures routed back to the owning developer as tickets.
+- Mentored and guided two junior developers through code reviews, pairing and day-to-day delivery.
+- Built Arkmind's Claude skills library and spec-driven ticket-to-PR workflows, authoring 3,600+ pull requests across 30+ repositories in nine months.
+- Developed DCRIS, a credit reporting platform for licensed moneylenders under AoDL, and revamped the Arkmind landing page with Astro and Tailwind CSS.
+- Tech stack: TypeScript, React, Node.js, Hono, Prisma, MySQL, Redis, BullMQ, Playwright, Turborepo, Kubernetes, AWS, Cloudflare, MCP
 
 === Associate Software Developer \
 _Arkmind Sdn. Bhd._ \

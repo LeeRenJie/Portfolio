@@ -3,6 +3,34 @@ import PropTypes from 'prop-types';
 
 const projects = [
   {
+    id: 'arkwiki',
+    title: 'ArkWiki',
+    category: 'KNOWLEDGE_PLATFORM',
+    status: 'Live',
+    description: 'Sole-engineer documentation platform for regulated lending. Docs track the code they describe and flag themselves when it changes, and a self-hosted LLM answers questions with citations. Reachable from Claude through an RBAC-scoped MCP server and from Microsoft Teams.',
+    tech: ['React', 'Vite', 'Hono', 'Prisma', 'MySQL', 'MCP', 'Kubernetes'],
+    metrics: {
+      scale: '50+ MCP tools',
+      type: 'Company-wide Knowledge Base'
+    },
+    link: null,
+    github: null
+  },
+  {
+    id: 'arkticket',
+    title: 'ArkTicket',
+    category: 'DELIVERY_PLATFORM',
+    status: 'Live',
+    description: 'In-house ticketing and delivery platform that replaced Jira and Redmine for clients and internal teams. Boards, releases, test-case workbooks, and nightly regression runs that open, reopen and close their own tickets.',
+    tech: ['React', 'TypeScript', 'Node.js', 'MySQL', 'Playwright', 'MCP'],
+    metrics: {
+      impact: 'Replaced Jira and Redmine',
+      type: 'Ticketing + Regression Testing'
+    },
+    link: null,
+    github: null
+  },
+  {
     id: 'arkhp',
     title: 'ArkHP',
     category: 'FINTECH_SYSTEM',
@@ -60,14 +88,14 @@ const projects = [
   // },
   {
     id: 'arkcash-whitelabel',
-    title: 'ArkCash',
-    category: 'FINTECH_VARIANTS',
-    status: 'In Progress',
-    description: 'Implemented frontend and backend enhancements, resolved bugs, and supported feature rollouts across multiple fintech product variants.',
-    tech: ['React', 'TypeScript', 'Node.js', '.NET'],
+    title: 'ArkCash v2',
+    category: 'LENDING_PLATFORM',
+    status: 'Live',
+    description: 'Lending platform rebuilt from scratch. Each lender configures its own products and customer journeys without a developer, from application through approval, e-signing and payout, including automated Islamic (Tawarruq) trading.',
+    tech: ['React', 'TypeScript', 'Node.js', 'Prisma', 'Turborepo', 'Playwright', 'Docker'],
     metrics: {
-      type: 'Multi-Variant Platform',
-      scope: 'Bug Fixes & Feature Enhancements'
+      tests: '370+ nightly E2E cases',
+      type: 'Configurable Lending Platform'
     },
     link: null,
     github: null

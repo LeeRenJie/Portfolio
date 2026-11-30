@@ -8,16 +8,16 @@ const experiences = [
     period: "Mar 2026 — Present",
     location: "Puchong, MY",
     highlights: [
-      "Architected and shipped ArkWiki end-to-end as sole engineer: a documentation platform for regulated lending (React/Vite, Hono, Prisma/MySQL, a 50+ tool RBAC-scoped MCP server and a Microsoft Teams bot) with a self-hosted LLM for cited answers, deployed on Kubernetes. It replaced the legacy wiki company-wide.",
-      "Lead contributor to ArkTicket, the in-house delivery platform that replaced Jira and Redmine for clients and internal teams. Built test-case workbooks, nightly regression runs that file their own tickets, code-to-docs drift tracking with ArkWiki, and an MCP connector for AI agents.",
-      "Rebuilt the ArkCash lending platform from scratch as a Turborepo monorepo: a no-code customer journey builder, maker-checker roles with approval limits, encrypted provider connections (eKYC, e-signing, payments, email) and automated Islamic (Tawarruq) trading, covered by a nightly Playwright suite of 370+ cases.",
+      "Architected and shipped an internal documentation platform end-to-end as sole engineer for regulated lending (React/Vite, Hono, Prisma/MySQL, a 50+ tool RBAC-scoped MCP server and a Microsoft Teams bot) with a self-hosted LLM for cited answers, deployed on Kubernetes. It replaced the legacy wiki company-wide.",
+      "Lead contributor to the in-house ticketing and delivery platform that replaced Jira and Redmine for clients and internal teams. Built test-case workbooks, nightly regression runs that file their own tickets, code-to-docs drift tracking, and an MCP connector for AI agents.",
+      "Rebuilt the company's core lending platform from scratch as a Turborepo monorepo: a no-code customer journey builder, maker-checker roles with approval limits, encrypted provider connections (eKYC, e-signing, payments, email) and automated Islamic (Tawarruq) trading, covered by a nightly Playwright suite of 370+ cases.",
       "Led the migration of a pawnshop management system from three legacy repos into a typed monorepo: ported the back office, added a React Native customer app and shared Zod types, closed IDOR and rate-limit gaps, and moved production onto AWS behind Cloudflare.",
       "Shipped 1,000+ pull requests across hire-purchase and loan origination platforms (dealer applications, credit assessment, collections, credit reporting), including splitting a client onto its own codebase and a Redis/BullMQ round-robin case-assignment engine.",
       "Led the company-wide regression testing setup: nightly Playwright runs on each project's own isolated copy, test cases mapped to epics, and failures routed back to the owning developer as tickets.",
       "Mentored and guided two junior developers through code reviews, pairing and day-to-day delivery.",
       "Led security hardening across lending products: access-control and login fixes, webhook signature checks, CSRF and CSP, and rate limiting.",
-      "Built Arkmind's Claude skills library and spec-driven ticket-to-PR workflows (spec, plan, tests, PR, Playwright proof on the deployed environment), authoring 3,600+ pull requests across 30+ repositories in nine months.",
-      "Developed DCRIS, a credit reporting platform for licensed moneylenders under AoDL, and benchmarked six document-AI engines against ground truth for payslip and bank-statement extraction.",
+      "Built the company's Claude skills library and spec-driven ticket-to-PR workflows (spec, plan, tests, PR, Playwright proof on the deployed environment), authoring 3,600+ pull requests across 30+ repositories in nine months.",
+      "Developed a credit reporting platform for licensed moneylenders under AoDL, and benchmarked six document-AI engines against ground truth for payslip and bank-statement extraction.",
       "Revamped the Arkmind corporate landing page using Astro and Tailwind CSS, improving site performance and SEO."
     ],
     tech: ["TypeScript", "React", "Node.js", "Hono", "Prisma", "MySQL", "Redis", "BullMQ", "Playwright", "Turborepo", "Kubernetes", "AWS", "Cloudflare", "MCP"]

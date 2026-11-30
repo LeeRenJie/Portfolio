@@ -30,22 +30,22 @@ Software Engineer with 2 years of experience building fintech platforms in React
 _Arkmind Sdn. Bhd._ \
 #term[Mar 2026 -- Present][Puchong, MY]
 
-- Architected and shipped ArkWiki end-to-end as sole engineer: a documentation platform for regulated lending (React/Vite, Hono, Prisma/MySQL, a 50+ tool RBAC-scoped MCP server, a Microsoft Teams bot) with a self-hosted LLM for cited answers, deployed on Kubernetes. It replaced the legacy wiki company-wide.
-- Lead contributor to ArkTicket, the in-house delivery platform that replaced Jira and Redmine: test-case workbooks, nightly regression runs that file their own tickets, code-to-docs drift tracking and an MCP connector for AI agents.
-- Rebuilt the ArkCash lending platform from scratch as a Turborepo monorepo: no-code journey builder, maker-checker roles, encrypted provider connections (eKYC, e-signing, payments, email) and automated Islamic (Tawarruq) trading, covered by 370+ nightly Playwright cases.
+- Architected and shipped an internal documentation platform end-to-end as sole engineer for regulated lending (React/Vite, Hono, Prisma/MySQL, a 50+ tool RBAC-scoped MCP server, a Microsoft Teams bot) with a self-hosted LLM for cited answers, deployed on Kubernetes. It replaced the legacy wiki company-wide.
+- Lead contributor to the in-house ticketing and delivery platform that replaced Jira and Redmine: test-case workbooks, nightly regression runs that file their own tickets, code-to-docs drift tracking and an MCP connector for AI agents.
+- Rebuilt the company's core lending platform from scratch as a Turborepo monorepo: no-code journey builder, maker-checker roles, encrypted provider connections (eKYC, e-signing, payments, email) and automated Islamic (Tawarruq) trading, covered by 370+ nightly Playwright cases.
 - Led a pawnshop system's migration from three legacy repos into a typed monorepo with a React Native customer app, then moved production onto AWS behind Cloudflare.
 - Shipped 1,000+ pull requests across hire-purchase and loan origination platforms, including a Redis/BullMQ round-robin case-assignment engine, and led security hardening across lending products.
 - Led the company-wide regression testing setup: nightly Playwright runs on isolated per-project copies, with failures routed back to the owning developer as tickets.
 - Mentored and guided two junior developers through code reviews, pairing and day-to-day delivery.
-- Built Arkmind's Claude skills library and spec-driven ticket-to-PR workflows, authoring 3,600+ pull requests across 30+ repositories in nine months.
-- Developed DCRIS, a credit reporting platform for licensed moneylenders under AoDL, and revamped the Arkmind landing page with Astro and Tailwind CSS.
+- Built the company's Claude skills library and spec-driven ticket-to-PR workflows, authoring 3,600+ pull requests across 30+ repositories in nine months.
+- Developed a credit reporting platform for licensed moneylenders under AoDL, and revamped the corporate landing page with Astro and Tailwind CSS.
 - Tech stack: TypeScript, React, Node.js, Hono, Prisma, MySQL, Redis, BullMQ, Playwright, Turborepo, Kubernetes, AWS, Cloudflare, MCP
 
 === Associate Software Developer \
 _Arkmind Sdn. Bhd._ \
 #term[Nov 2024 -- Feb 2026][Puchong, MY]
 
-- Focused primarily on a Loan Management System digitizing the hire purchase loan process for Carsome, modernizing end-to-end workflows for motorcycles and other assets.
+- Focused primarily on a Loan Management System digitizing the hire purchase loan process for a major automotive financier, modernizing end-to-end workflows for motorcycles and other assets.
 - Built and launched an Islamic financing product landing page, supporting adoption by thousands of borrowers and ensuring accessibility compliance.
 - Developed and maintained multiple white-label fintech product variants, reducing bug turnaround times and improving system performance.
 - Contributed to the development of a subscription-based SaaS lending platform, enabling licensed moneylenders to manage applications, compliance, and borrower workflows through a modular web app.
@@ -107,8 +107,8 @@ Diploma ICT Specialism in Software Engineering. Scored 3.79 CGPA
 #link("https://arkmind.com.my/")[=== Arkmind Landing Page - Arkmind Sdn. Bhd.] \
 Revamped the corporate landing page using Astro and Tailwind CSS, replacing the legacy WordPress site for improved performance, design, and SEO. Built fully with Claude Code using MCP connections to Stitch, 21st Dev, and Nano Banana.
 
-=== ArkHP - Arkmind Sdn. Bhd. \
-Digitized the hire purchase process for BH Capital and Carsome, improving application efficiency and compliance.
+=== Hire Purchase Loan Management System - Arkmind Sdn. Bhd. \
+Digitized the hire purchase process for automotive financiers, improving application efficiency and compliance.
 
 === CredMatch - Arkmind Sdn. Bhd. \
 Lead generation marketplace connecting rejected borrower profiles from aggregator partners with KPKT-licensed moneylenders, reducing lender acquisition costs through a per-lead revenue model.
@@ -119,7 +119,7 @@ Delivered frontend development for product landing pages, including an Islamic f
 === SaaS Lending Platform - Arkmind Sdn. Bhd. \
 Developed a subscription-based modular web app for licensed moneylenders, enabling them to manage loan applications, compliance, and borrower workflows efficiently.
 
-=== ArkCash White-Label Products - Arkmind Sdn. Bhd. \
+=== White-Label Lending Products - Arkmind Sdn. Bhd. \
 Implemented frontend and backend enhancements, resolved bugs, and supported feature rollouts across multiple fintech product variants.
 
 #link("https://aodl.com.my/")[=== AoDL WordPress Website - Arkmind Sdn. Bhd.] \

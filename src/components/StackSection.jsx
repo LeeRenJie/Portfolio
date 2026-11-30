@@ -5,10 +5,10 @@ const skillCategories = [
   {
     category: "Frontend",
     skills: [
-      { name: "React.js", level: 90, projects: ["CredMatch", "ArkHP", "redCASH", "SaaS Lending"] },
+      { name: "React.js", level: 90, projects: ["CredMatch", "Hire Purchase LMS", "redCASH", "SaaS Lending"] },
       { name: "Next.js", level: 55, projects: ["Hireti", "VerifyMy"] },
       { name: "React Native", level: 65, projects: ["Codeo Mobile App"] },
-      { name: "TypeScript", level: 88, projects: ["CredMatch", "ArkHP", "Hireti", "SaaS Lending"] },
+      { name: "TypeScript", level: 88, projects: ["CredMatch", "Hire Purchase LMS", "Hireti", "SaaS Lending"] },
       { name: "Redux", level: 85, projects: ["CredMatch", "Codeo App"] },
       { name: "Ant Design", level: 88, projects: ["CredMatch"] },
       { name: "TailwindCSS", level: 92, projects: ["Hireti", "Codeo Landing", "redCASH"] },
@@ -20,12 +20,12 @@ const skillCategories = [
   {
     category: "Backend",
     skills: [
-      { name: "Node.js", level: 80, projects: ["ArkHP", "Codeo Backend", "JobBuddy"] },
+      { name: "Node.js", level: 80, projects: ["Hire Purchase LMS", "Codeo Backend", "JobBuddy"] },
       { name: "Express.js", level: 78, projects: ["Codeo Backend", "Sheet Linker"] },
-      { name: ".NET", level: 60, projects: ["ArkCash White-Label"] },
+      { name: ".NET", level: 60, projects: ["White-Label Lending Products"] },
       { name: "Ruby On Rails", level: 55, projects: ["Internal Tools"] },
-      { name: "Prisma ORM", level: 85, projects: ["ArkHP", "ArkWiki", "ArkCash v2"] },
-      { name: "Hono", level: 75, projects: ["ArkWiki"] },
+      { name: "Prisma ORM", level: 85, projects: ["Hire Purchase LMS", "Docs Platform", "Lending Platform"] },
+      { name: "Hono", level: 75, projects: ["Docs Platform API"] },
       { name: "Redis + BullMQ", level: 70, projects: ["Loan Origination Case Assignment"] },
       { name: "Apollo GraphQL", level: 40, projects: ["Codeo Mobile App"] },
       { name: "Hasura", level: 40, projects: ["Codeo Mobile App"] }
@@ -34,7 +34,7 @@ const skillCategories = [
   {
     category: "Database",
     skills: [
-      { name: "MySQL", level: 88, projects: ["ArkHP", "CredMatch", "SaaS Lending"] },
+      { name: "MySQL", level: 88, projects: ["Hire Purchase LMS", "CredMatch", "SaaS Lending"] },
       { name: "MongoDB", level: 60, projects: ["JobBuddy Discord Bot"] }
     ]
   },
@@ -57,7 +57,7 @@ const skillCategories = [
     skills: [
       { name: "Prompt Engineering", level: 95, projects: ["AI-Powered Workflows"] },
       { name: "Claude Code", level: 95, projects: ["Arkmind Skills Library", "Spec-Driven Ticket-to-PR", "Portfolio"] },
-      { name: "MCP Servers", level: 88, projects: ["ArkWiki", "ArkTicket"] },
+      { name: "MCP Servers", level: 88, projects: ["Docs Platform", "Delivery Platform"] },
       { name: "Lovable", level: 80, projects: ["Rapid Prototyping"] },
       { name: "V0", level: 75, projects: ["UI Generation"] },
       { name: "n8n", level: 70, projects: ["Workflow Automation"] },
@@ -76,7 +76,7 @@ const skillCategories = [
       { name: "Turborepo", level: 75, projects: ["Arkmind Monorepo"] },
       { name: "Termius", level: 90, projects: ["SSH Management"] },
       { name: "Jest", level: 70, projects: ["Codeo App Testing, Arkmind Related Projects"] },
-      { name: "Playwright", level: 85, projects: ["ArkCash v2 Nightly Regression", "ArkTicket Regression Runs"] },
+      { name: "Playwright", level: 85, projects: ["Lending Platform Nightly Regression", "Delivery Platform Regression Runs"] },
       { name: "SonarQube", level: 75, projects: ["Code Quality Scanning, Arkmind Related Projects"] }
     ]
   }

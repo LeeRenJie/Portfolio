@@ -3,8 +3,8 @@ import PropTypes from 'prop-types';
 
 const projects = [
   {
-    id: 'arkwiki',
-    title: 'ArkWiki',
+    id: 'docs-platform',
+    title: 'AI Docs Platform',
     category: 'KNOWLEDGE_PLATFORM',
     status: 'Live',
     description: 'Sole-engineer documentation platform for regulated lending. Docs track the code they describe and flag themselves when it changes, and a self-hosted LLM answers questions with citations. Reachable from Claude through an RBAC-scoped MCP server and from Microsoft Teams.',
@@ -17,8 +17,8 @@ const projects = [
     github: null
   },
   {
-    id: 'arkticket',
-    title: 'ArkTicket',
+    id: 'delivery-platform',
+    title: 'Delivery Platform',
     category: 'DELIVERY_PLATFORM',
     status: 'Live',
     description: 'In-house ticketing and delivery platform that replaced Jira and Redmine for clients and internal teams. Boards, releases, test-case workbooks, and nightly regression runs that open, reopen and close their own tickets.',
@@ -31,11 +31,11 @@ const projects = [
     github: null
   },
   {
-    id: 'arkhp',
-    title: 'ArkHP',
+    id: 'hire-purchase-lms',
+    title: 'Hire Purchase LMS',
     category: 'FINTECH_SYSTEM',
     status: 'Live',
-    description: 'Digitized the hire purchase process for motorcycles/cars in Malaysia for BH Capital/Carsome Capital, improving application efficiency and compliance.',
+    description: 'Digitized the hire purchase process for motorcycles/cars in Malaysia for automotive financiers, improving application efficiency and compliance.',
     tech: ['React', 'TypeScript', 'TailwindCSS', 'Node.js', 'MySQL', 'Prisma', 'SonarQube', 'Jest'],
     metrics: {
       impact: 'Modernized end-to-end workflows for asset financing',
@@ -87,8 +87,8 @@ const projects = [
   //   github: null
   // },
   {
-    id: 'arkcash-whitelabel',
-    title: 'ArkCash v2',
+    id: 'lending-platform',
+    title: 'Lending Platform',
     category: 'LENDING_PLATFORM',
     status: 'Live',
     description: 'Lending platform rebuilt from scratch. Each lender configures its own products and customer journeys without a developer, from application through approval, e-signing and payout, including automated Islamic (Tawarruq) trading.',

@@ -39,7 +39,8 @@ _Arkmind Sdn. Bhd._ \
 - Led the company-wide regression testing setup: nightly Playwright runs on isolated per-project copies, with failures routed back to the owning developer as tickets.
 - Mentored and guided two junior developers through code reviews, pairing and day-to-day delivery.
 - Built the company's Claude skills library and spec-driven ticket-to-PR workflows, authoring 3,600+ pull requests across 30+ repositories in nine months.
-- Developed a credit reporting platform for licensed moneylenders under AoDL, and revamped the corporate landing page with Astro and Tailwind CSS.
+- Built and launched to production, as primary engineer, a shared credit-information registry for a licensed moneylenders' association: reviewed bulk loan uploads, consent-gated searches and watchlists billed by credits, and cross-lender duplicate warnings, on keyless AWS behind a Cloudflare Tunnel.
+- Benchmarked six document-AI engines for payslip and bank-statement extraction, and revamped the corporate landing page with Astro and Tailwind CSS.
 - Tech stack: TypeScript, React, Node.js, Hono, Prisma, MySQL, Redis, BullMQ, Playwright, Turborepo, Kubernetes, AWS, Cloudflare, MCP
 
 === Associate Software Developer \

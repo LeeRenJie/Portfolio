@@ -18,8 +18,8 @@ const experiences = [
       "Mentored and guided two junior developers through code reviews, pairing and day-to-day delivery.",
       "Led security hardening across lending products: access-control and login fixes, webhook signature checks, CSRF and CSP, and rate limiting.",
       "Built the company's Claude skills library and spec-driven ticket-to-PR workflows (spec, plan, tests, PR, Playwright proof on the deployed environment), authoring 3,600+ pull requests across 30+ repositories in nine months.",
-      "Developed a credit reporting platform for licensed moneylenders under AoDL, and benchmarked six document-AI engines against ground truth for payslip and bank-statement extraction.",
-      "Revamped the Arkmind corporate landing page using Astro and Tailwind CSS, improving site performance and SEO."
+      "Built and launched to production, as primary engineer (220+ commits), a shared credit-information registry for a licensed moneylenders' association: reviewed bulk uploads of loan records, consent-gated borrower searches and watchlists billed by credits, and duplicate-application warnings across lenders. Shipped with audited search history, Playwright CI and a security audit, on a keyless AWS EC2 behind a Cloudflare Tunnel.",
+      "Benchmarked six document-AI engines against ground truth for payslip and bank-statement extraction, and revamped the corporate landing page with Astro and Tailwind CSS."
     ],
     tech: ["TypeScript", "React", "Node.js", "Hono", "Prisma", "MySQL", "Redis", "BullMQ", "Playwright", "Turborepo", "Kubernetes", "AWS", "Cloudflare", "MCP"]
   },

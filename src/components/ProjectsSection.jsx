@@ -59,6 +59,20 @@ const projects = [
     github: null
   },
   {
+    id: 'credit-registry',
+    title: 'Credit Registry',
+    category: 'REGTECH',
+    status: 'Live',
+    description: "Shared credit-information registry for a licensed moneylenders' association. Lenders upload loan records for review, run consent-gated borrower searches and watchlists billed by credits, and see duplicate applications across lenders. Built and launched to production as primary engineer.",
+    tech: ['Next.js', 'TypeScript', 'Prisma', 'MySQL', 'Playwright', 'AWS', 'Cloudflare'],
+    metrics: {
+      role: 'Primary engineer (220+ commits)',
+      type: 'Industry Credit Registry'
+    },
+    link: null,
+    github: null
+  },
+  {
     id: 'hire-purchase-lms',
     title: 'Hire Purchase LMS',
     category: 'FINTECH_SYSTEM',
